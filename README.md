@@ -78,7 +78,13 @@ Humanizer 4.0.0 采用 MIT 许可，授权文本随技能保存在 `resources/sk
 
 ## 依赖
 
-`package.json` 的 `devDependencies` 通过本机 `vendor/` 下的 SDK 安装包解析，该目录是本地构建产物，不随源码发布。克隆仓库后请把这两个依赖指向公开发布的版本（`steamharness`、`@steamharness/cli`），或放入与本机一致的安装包。
+`package.json` 的 `devDependencies` 通过 `vendor/` 下的 SDK 安装包解析，两个包已随仓库提交，克隆后可直接安装：
+
+```sh
+pnpm install
+```
+
+`vendor/steamharness/` 里的 tgz 是本机构建产物（`steamharness` 0.2.17、`@steamharness/cli` 0.2.17），并非从公开 registry 下载：包内含构建时的本机绝对路径字符串。要换成公开发布版本，请替换该目录下的安装包并同步 `pnpm-lock.yaml`。
 
 ## 模型
 

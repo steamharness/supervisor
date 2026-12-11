@@ -3,5 +3,3 @@ node_modules/
 .env
 .env.*
 *.log
-# 本地 SDK 安装包（构建产物，含本机路径，不随源码发布）
-vendor/
