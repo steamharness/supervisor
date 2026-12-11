@@ -1,0 +1,9 @@
+.git/
+node_modules/
+dist/steamharness/cache/
+dist/steamharness/reports/
+dist/steamharness/release/
+dist/steamharness/tmp/
+.env
+.env.*
+*.log

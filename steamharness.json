@@ -1,0 +1,32 @@
+{
+  "id": "afad1cd8-71cd-41a8-97b7-a805e758348e",
+  "name": "supervisor",
+  "version": "0.1.0",
+  "entries": [
+    {
+      "entryId": "main",
+      "type": "bot",
+      "name": "supervisor",
+      "root": ".",
+      "entry": "index.ts",
+      "configuration": "configuration.json",
+      "folderContext": true
+    }
+  ],
+  "defaultEntry": "main",
+  "projectCard": {
+    "icon": "bot",
+    "iconColor": "#f2dad9",
+    "iconBackgroundColor": "#551e41"
+  },
+  "projectInfo": {
+    "localizedNames": {
+      "en": "supervisor",
+      "zh-CN": "supervisor"
+    },
+    "declarations": [],
+    "platformSupport": {
+      "mode": "agnostic"
+    }
+  }
+}

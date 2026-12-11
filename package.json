@@ -1,0 +1,16 @@
+{
+  "name": "supervisor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "steamharness web .",
+    "release": "steamharness release .",
+    "inspect": "steamharness structure .",
+    "run:json": "steamharness json ."
+  },
+  "devDependencies": {
+    "steamharness": "file:./vendor/steamharness/steamharness.tgz",
+    "@steamharness/cli": "file:./vendor/steamharness/steamharness-cli.tgz"
+  }
+}
